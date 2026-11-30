@@ -13,7 +13,7 @@
 | **2. Real-Time Multi-Messenger Telemetry** | **LYNA MAXI Platform** (NASA GCN, MAXI GSC, Swift BAT, Einstein Probe WXT, IGWN, IceCube) | 📂 `Lyna-Legacy` |
 | **3. Computational Biophysics & Pre-IND Translation** | **MORPHEUS-HD** & **DLMC v4.3** (Huntington's disease modeling) | 📂 `Lyna-Legacy/06_Project_Morpheus` · `10.5281/zenodo.23607241` |
 | **4. Quantitative Econometrics & Reproducible Science** | **DAMP Model** & **FrozenKit v0.1.0** (SHA-256 cryptographic protocol freezing) | 📂 `Lyna-Legacy/23_Project_DAMP` · `10.5281/zenodo.24514770` |
-| **5. AI Security, Audit & Formal Verification** | **KAMAR-META-AGENT**, **KAMAR-CORE-Enterprise**, **Lean 4**, **Coq** | 📂 `kamar-meta-agent` (`10.5281/zenodo.24288468`) · `KAMAR-CORE-Enterprise` |
+| **5. AI Security, Audit & Formal Verification** | **KAMAR-META-AGENT** (*Meta Global AI Developer Hackathon* prototype), **KAMAR-CORE-Enterprise**, **Lean 4**, **Coq** | 📂 `kamar-meta-agent` (`10.5281/zenodo.24288468`) · `KAMAR-CORE-Enterprise` |
 
 ---
 
